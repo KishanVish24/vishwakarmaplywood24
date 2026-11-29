@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishwakarma Carpenter & Plywood | Premium Woodwork & Materials</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom styles to blend with Tailwind */
+        .bg-wood-dark { background-color: #2C1A11; }
+        .bg-wood-light { background-color: #FDFBF7; }
+        .text-wood-brand { color: #8B4513; }
+        .border-wood-brand { border-color: #8B4513; }
+    </style>
+</head>
+<body class="bg-wood-light text-stone-800 font-sans antialiased">
+
+    <header class="fixed w-full z-50 bg-[#2C1A11]/95 backdrop-blur-md shadow-lg border-b border-amber-900/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex flex-col">
+                    <span class="text-xl font-bold tracking-wider text-amber-400">VISHWAKARMA</span>
+                    <span class="text-xs uppercase tracking-widest text-stone-300">Carpenter & Plywood</span>
+                </div>
+
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#hero" data-en="Home" data-hi="घर" class="text-amber-400 hover:text-white transition">Home</a>
+                    <a href="#materials" data-en="Plywood Materials" data-hi="प्लाई सामग्री" class="text-stone-300 hover:text-amber-400 transition">Plywood Materials</a>
+                    <a href="#kitchen" data-en="Modular Kitchen" data-hi="मॉड्यूलर किचन" class="text-stone-300 hover:text-amber-400 transition">Modular Kitchen</a>
+                    <a href="#shelving" data-en="Custom Shelving" data-hi="कस्टम शेल्विंग" class="text-stone-300 hover:text-amber-400 transition">Custom Shelving</a>
+                    <a href="#furniture" data-en="Furniture Portfolio" data-hi="फर्नीचर पोर्टफोलियो" class="text-stone-300 hover:text-amber-400 transition">Furniture Portfolio</a>
+                    <a href="#why-choose-us" data-en="Why Us" data-hi="हमें क्यों चुनें" class="text-stone-300 hover:text-amber-400 transition">Why Us</a>
+                </nav>
+
+                <div class="hidden md:flex items-center gap-4">
+                    <button id="lang-toggle" class="px-3 py-2 rounded-md text-xs font-semibold bg-amber-400/20 text-amber-400 border border-amber-400/40 hover:bg-amber-400/30 transition flex items-center gap-2">
+                        <span class="text-sm">🌐</span>
+                        <span data-en="EN" data-hi="HI" class="font-bold">EN</span>
+                        <span>/</span>
+                        <span data-en="हिंदी" data-hi="English" class="font-bold">हिंदी</span>
+                    </button>
+                    <a href="#contact" data-en="Get a Quote" data-hi="कोटेशन प्राप्त करें" class="inline-flex items-center justify-center px-5 py-2.5 border border-transparent text-sm font-medium rounded-md text-stone-900 bg-amber-400 hover:bg-amber-500 transition shadow-md">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center gap-3">
+                    <button id="lang-toggle-mobile" class="px-2 py-1 rounded text-xs font-bold bg-amber-400/20 text-amber-400 border border-amber-400/40">
+                        <span data-en="EN" data-hi="HI">EN</span>/<span data-en="HI" data-hi="EN">HI</span>
+                    </button>
+                    <button id="mobile-menu-btn" type="button" class="text-stone-300 hover:text-white focus:outline-none" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#2C1A11] border-b border-amber-900/30 px-4 pt-2 pb-6 space-y-2">
+            <a href="#hero" data-en="Home" data-hi="घर" class="block px-3 py-2 rounded-md text-base font-medium text-amber-400 bg-stone-900/50">Home</a>
+            <a href="#materials" data-en="Plywood Materials" data-hi="प्लाई सामग्री" class="block px-3 py-2 rounded-md text-base font-medium text-stone-300 hover:text-amber-400">Plywood Materials</a>
+            <a href="#kitchen" data-en="Modular Kitchen" data-hi="मॉड्यूलर किचन" class="block px-3 py-2 rounded-md text-base font-medium text-stone-300 hover:text-amber-400">Modular Kitchen</a>
+            <a href="#shelving" data-en="Custom Shelving" data-hi="कस्टम शेल्विंग" class="block px-3 py-2 rounded-md text-base font-medium text-stone-300 hover:text-amber-400">Custom Shelving</a>
+            <a href="#furniture" data-en="Furniture Portfolio" data-hi="फर्नीचर पोर्टफोलियो" class="block px-3 py-2 rounded-md text-base font-medium text-stone-300 hover:text-amber-400">Furniture Portfolio</a>
+            <a href="#why-choose-us" data-en="Why Us" data-hi="हमें क्यों चुनें" class="block px-3 py-2 rounded-md text-base font-medium text-stone-300 hover:text-amber-400">Why Us</a>
+            <a href="#contact" data-en="Get a Quote" data-hi="कोटेशन प्राप्त करें" class="block w-full text-center px-3 py-2.5 mt-4 rounded-md text-base font-medium text-stone-900 bg-amber-400">Get a Quote</a>
+        </div>
+    </header>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 bg-stone-900 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center" style="background-image: url('image_0.png');"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/80 to-stone-950/90 z-0"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center sm:px-6 lg:px-8">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/10 text-amber-400 uppercase tracking-widest mb-6 border border-amber-400/20" data-en="Premium Woodworking & Timber Sales" data-hi="प्रीमियम वुडवर्किंग और टिम्बर बिक्रय">
+                Premium Woodworking & Timber Sales
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                <span data-en="Vishwakarma Carpenter & Plywood:" data-hi="विश्वकर्मा कारपेंटर और प्लाई:">Vishwakarma Carpenter & Plywood:</span><br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-orange-300 to-amber-200" data-en="From Premium Materials to Master Craftsmanship." data-hi="प्रीमियम सामग्री से लेकर बेहतरीन कारीगरी तक।">
+                    From Premium Materials to Master Craftsmanship.
+                </span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-stone-300 mb-10 leading-relaxed" data-en="Your trusted partners for durable plywood and custom woodworking. We blend legacy woodwork values with modern architectural layouts." data-hi="टिकाऊ प्लाई और कस्टम वुडवर्किंग के लिए आपके विश्वस्त साथी। हम विरासत वुडवर्क मूल्यों को आधुनिक स्थापत्य लेआउट के साथ मिश्रित करते हैं।">
+                Your trusted partners for durable plywood and custom woodworking. We blend legacy woodwork values with modern architectural layouts.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#furniture" data-en="View Our Work" data-hi="हमारा काम देखें" class="px-8 py-4 bg-amber-400 text-stone-950 font-bold rounded-md shadow-lg hover:bg-amber-500 transition flex items-center justify-center gap-2">
+                    View Our Work <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+                <a href="#contact" data-en="Enquire Now" data-hi="अभी पूछें" class="px-8 py-4 bg-transparent text-white font-semibold border-2 border-stone-600 rounded-md hover:bg-white/5 hover:border-white transition flex items-center justify-center">
+                    Enquire Now
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-[0]">
+            <svg class="relative block w-full h-[60px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M1200 120L0 16.48V120h1200V120z" class="fill-[#FDFBF7]"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="materials" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-stone-200/60">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5">
+                <span class="text-sm font-bold uppercase tracking-widest text-wood-brand" data-en="Premium Timber & Supplies" data-hi="प्रीमियम लकड़ी और आपूर्ति">Premium Timber & Supplies</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2 mb-6 tracking-tight" data-en="High-Grade Plywood For Unmatched Longevity" data-hi="असाधारण स्थायिता के लिए उच्च-ग्रेड प्लाई"> High-Grade Plywood For Unmatched Longevity</h2>
+                <p class="text-stone-600 leading-relaxed mb-6" data-en="A beautiful home requires the toughest foundation. We don't just engineer furniture; we supply the finest raw plywood directly to retailers and retail customers at highly transparent prices." data-hi="एक सुंदर घर को मजबूत नींव की जरूरत होती है। हम केवल फर्नीचर इंजीनियर नहीं करते; हम खुदरा विक्रेताओं और खुदरा ग्राहकों को सीधे सर्वश्रेष्ठ कच्चे प्लाई की आपूर्ति करते हैं।">
+                    A beautiful home requires the toughest foundation. We don't just engineer furniture; we supply the finest raw plywood directly to retailers and retail customers at highly transparent prices.
+                </p>
+                <div class="flex items-center gap-4 p-4 bg-amber-50 rounded-lg border border-amber-200/60">
+                    <i class="fa-solid fa-truck-fast text-2xl text-amber-600"></i>
+                    <div>
+                        <h4 class="font-bold text-stone-900 text-sm" data-en="Wholesale & Retail Supply" data-hi="थोक और खुदरा आपूर्ति">Wholesale & Retail Supply</h4>
+                        <p class="text-xs text-stone-600" data-en="Bulk delivery directly available for residential sites or commercial projects." data-hi="आवासीय साइटों या वाणिज्यिक परियोजनाओं के लिए सीधे थोक डिलीवरी उपलब्ध है।">Bulk delivery directly available for residential sites or commercial projects.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="material-card bg-white p-8 rounded-xl shadow-xs border border-stone-100 hover:shadow-md transition cursor-pointer group" role="button" tabindex="0" data-image="image6.jpeg" data-title-en="Waterproof Ply (BWP)" data-title-hi="वाटरप्रूफ प्लाई (बीडब्ल्यूपी)">
+                    <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center text-amber-700 mb-5"><i class="fa-solid fa-droplet-slash text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-2" data-en="Waterproof Ply (BWP)" data-hi="वाटरप्रूफ प्लाई (बीडब्ल्यूपी)">Waterproof Ply (BWP)</h3>
+                    <p class="text-sm text-stone-600 mb-4" data-en="Boiling Water Proof marine grades ideal for kitchens, bathrooms, and exterior structures." data-hi="खाना पकाने के कमरे, बाथरूम और बाहरी संरचनाओं के लिए आदर्श उबलते पानी प्रूफ समुद्री ग्रेड।">Boiling Water Proof marine grades ideal for kitchens, bathrooms, and exterior structures.</p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md"><i class="fa-solid fa-shield text-[10px]"></i> <span data-en="100% Termite Resistant" data-hi="100% दीमक प्रतिरोधी">100% Termite Resistant</span></span>
+                    <img src="image_06.jpeg" alt="Waterproof Ply" class="w-full h-full object-cover mt-5 rounded-lg">
+                </div>
+                <div class="material-card bg-white p-8 rounded-xl shadow-xs border border-stone-100 hover:shadow-md transition cursor-pointer group" role="button" tabindex="0" data-image="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80" data-title-en="Premium Laminates" data-title-hi="प्रीमियम लैमिनेट्स">
+                    <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center text-amber-700 mb-5"><i class="fa-solid fa-layer-group text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-2" data-en="Premium Laminates" data-hi="प्रीमियम लैमिनेट्स">Premium Laminates</h3>
+                    <p class="text-sm text-stone-600 mb-4" data-en="High-pressure structural laminates featuring textured, matte, and brilliant high-gloss finishes." data-hi="बनावट वाले, मैट और शानदार उच्च-चमक खत्म के साथ उच्च-दबाव संरचनात्मक लैमिनेट्स।">High-pressure structural laminates featuring textured, matte, and brilliant high-gloss finishes.</p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md"><i class="fa-solid fa-sparkles text-[10px]"></i> <span data-en="Scratch Proof" data-hi="खरोंच प्रूफ">Scratch Proof</span></span>
+                    <img src="image_07.jpeg" alt="Premium Laminates" class="w-full h-full object-cover mt-5 rounded-lg">
+                </div>
+                <div class="material-card bg-white p-8 rounded-xl shadow-xs border border-stone-100 hover:shadow-md transition cursor-pointer group" role="button" tabindex="0" data-image="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" data-title-en="Decorative Veneers" data-title-hi="सजावटी वेनियर्स">
+                    <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center text-amber-700 mb-5"><i class="fa-solid fa-tree text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-2" data-en="Decorative Veneers" data-hi="सजावटी वेनियर्स">Decorative Veneers</h3>
+                    <p class="text-sm text-stone-600 mb-4" data-en="Natural premium veneers to replicate rich, vintage solid-wood grains on luxury partitions." data-hi="विलासी विभाजन पर समृद्ध, विंटेज ठोस लकड़ी के अनाज की नकल करने के लिए प्राकृतिक प्रीमियम वेनियर्स।">Natural premium veneers to replicate rich, vintage solid-wood grains on luxury partitions.</p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-purple-700 bg-purple-50 px-2.5 py-1 rounded-md"><i class="fa-solid fa-gem text-[10px]"></i> <span data-en="Luxury Looks" data-hi="विलासवान दिखता है">Luxury Looks</span></span>
+                    <img src="images_08.jpeg" alt="Decorative Veneers" class="w-full h-full object-cover mt-5 rounded-lg">
+                </div>
+                <div class="material-card bg-white p-8 rounded-xl shadow-xs border border-stone-100 hover:shadow-md transition cursor-pointer group" role="button" tabindex="0" data-image="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1200&q=80" data-title-en="Commercial Ply (MR)" data-title-hi="वाणिज्यिक प्लाई (एमआर)">
+                    <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center text-amber-700 mb-5"><i class="fa-solid fa-box text-xl"></i></div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-2" data-en="Commercial Ply (MR)" data-hi="वाणिज्यिक प्लाई (एमआर)">Commercial Ply (MR)</h3>
+                    <p class="text-sm text-stone-600 mb-4" data-en="Moisture-resistant, high-density internal ply structures tailored for dry rooms and structural framing." data-hi="सूखे कमरों और संरचनात्मक फ्रेमिंग के लिए तैयार नमी-प्रतिरोधी, उच्च-घनत्व आंतरिक प्लाई संरचनाएं।">Moisture-resistant, high-density internal ply structures tailored for dry rooms and structural framing.</p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md"><i class="fa-solid fa-wallet text-[10px]"></i> <span data-en="Cost Effective" data-hi="किफायती">Cost Effective</span></span>
+                    <img src="image_09.jpeg" alt="Commercial Ply" class="w-full h-full object-cover mt-5 rounded-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="material-modal" aria-modal="true" role="dialog" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 transition-opacity duration-300 ease-out">
+        <div class="relative w-full max-w-5xl mx-auto overflow-hidden rounded-[28px] shadow-2xl bg-stone-950 ring-1 ring-white/10">
+            <button id="material-modal-close" type="button" class="absolute top-4 right-4 z-20 inline-flex items-center gap-2 rounded-full bg-stone-900/95 px-4 py-2 text-sm font-semibold text-white shadow-lg hover:bg-stone-800 transition">
+                <i class="fa-solid fa-xmark"></i>
+                <span data-en="Close (X)" data-hi="बंद करें (X)">Close (X)</span>
+            </button>
+            <div class="relative bg-stone-950">
+                <img id="material-modal-image" src="" alt="" class="w-full h-[70vh] sm:h-[80vh] object-cover bg-stone-900">
+            </div>
+            <div class="p-6 bg-stone-900 text-center text-stone-100">
+                <p id="material-modal-title" class="text-xl font-bold"></p>
+            </div>
+        </div>
+    </div>
+
+    <section id="kitchen" class="py-24 bg-stone-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sm font-bold uppercase tracking-widest text-wood-brand" data-en="Heart of the Home" data-hi="घर का दिल">Heart of the Home</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-1 mb-4" data-en="Modern Kitchen Solutions" data-hi="आधुनिक रसोई समाधान">Modern Kitchen Solutions</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center bg-white rounded-2xl overflow-hidden shadow-xl border border-stone-200/40">
+                <div class="lg:col-span-7 relative h-[450px] lg:h-[550px] bg-stone-200">
+                    <img src="image_4.jpeg" alt="Finished Orange and Red Modular Kitchen Work" class="w-full h-full object-cover">
+                    <div class="absolute bottom-4 left-4 bg-stone-950/80 backdrop-blur-xs text-white text-xs px-3 py-1.5 rounded-sm font-mono" data-en="Project Showcase: Custom Acrylic Modular Layout" data-hi="प्रोजेक्ट शोकेस: कस्टम एक्रिलिक मॉड्यूलर लेआउट">
+                        Project Showcase: Custom Acrylic Modular Layout
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 p-8 sm:p-12">
+                    <h3 class="text-2xl font-bold text-stone-900 mb-4" data-en="Tailored Culinary Spaces" data-hi="तैयार पाक स्थान">Tailored Culinary Spaces</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6" data-en="Transform your home with a custom-designed modular kitchen. From durable structures to sleek, stylish finishes. We maximize storage optimization using fluid hydraulic hinges, deep pull-out baskets, and water-immune base framing." data-hi="एक कस्टम-डिज़ाइन किए गए मॉड्यूलर रसोई के साथ अपने घर को बदलें। टिकाऊ संरचनाओं से लेकर चिकने, स्टाइलिश फिनिश तक। हम द्रव हाइड्रोलिक हिंज, गहरी पुल-आउट टोकरियों और पानी-प्रतिरोधी आधार फ्रेमिंग का उपयोग करके भंडारण अनुकूलन को अधिकतम करते हैं।">
+                        Transform your home with a custom-designed modular kitchen. From durable structures to sleek, stylish finishes. We maximize storage optimization using fluid hydraulic hinges, deep pull-out baskets, and water-immune base framing.
+                    </p>
+                    <ul class="space-y-3.5 mb-8 text-sm text-stone-700 font-medium">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-600"></i> <span data-en="Soft-Closing Premium Hardware" data-hi="नरम-बंद प्रीमियम हार्डवेयर">Soft-Closing Premium Hardware</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-600"></i> <span data-en="Smart Corner Unit Optimization" data-hi="स्मार्ट कोने यूनिट अनुकूलन">Smart Corner Unit Optimization</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-600"></i> <span data-en="Fire & Water Resistant Core Board Material" data-hi="अग्नि और जल प्रतिरोधी कोर बोर्ड सामग्री">Fire & Water Resistant Core Board Material</span></li>
+                    </ul>
+                    <a href="#contact" data-en="Consult for Kitchen Layout" data-hi="किचन लेआउट के लिए सलाह लें" class="inline-flex items-center gap-2 font-bold text-wood-brand hover:text-amber-700 transition group">
+                        Consult for Kitchen Layout <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shelving" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+                <span class="text-sm font-bold uppercase tracking-widest text-wood-brand" data-en="Commercial & Precision Storage" data-hi="वाणिज्यिक और सटीक भंडारण">Commercial & Precision Storage</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-1" data-en="Custom Shelving & Commercial Spaces" data-hi="कस्टम शेल्विंग और वाणिज्यिक स्थान">Custom Shelving & Commercial Spaces</h2>
+            </div>
+            <p class="max-w-md text-stone-600 text-sm mt-4 md:mt-0 leading-relaxed" data-en="Witness our process from raw material to a finished structure. Every millimeter is accurately cut to optimize vertical area space." data-hi="कच्चे माल से लेकर तैयार संरचना तक हमारी प्रक्रिया को देखें। प्रत्येक मिलीमीटर को लंबवत क्षेत्र अंतरिक्ष को अनुकूलित करने के लिए सटीक रूप से काटा जाता है।">
+                Witness our process from raw material to a finished structure. Every millimeter is accurately cut to optimize vertical area space.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-xl overflow-hidden shadow-md border border-stone-200/60 group">
+                <div class="h-80 sm:h-96 bg-stone-100 overflow-hidden relative">
+                    <img src="image_2.jpeg" alt="White Shelving Project Structural Setup" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-stone-950/70 text-white text-xs font-semibold px-3 py-1 rounded-full" data-en="In Progress" data-hi="प्रगति में">In Progress</span>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-stone-900 mb-1" data-en="Precision Commercial Racks" data-hi="सटीक वाणिज्यिक रैक">Precision Commercial Racks</h4>
+                    <p class="text-xs text-stone-500" data-en="Heavy-duty internal multi-tier white framework for high weight capacity retail storage." data-hi="उच्च वजन क्षमता खुदरा भंडारण के लिए भारी-शुल्क आंतरिक बहु-स्तरीय सफेद ढांचा।">Heavy-duty internal multi-tier white framework for high weight capacity retail storage.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl overflow-hidden shadow-md border border-stone-200/60 group">
+                <div class="h-80 sm:h-96 bg-stone-100 overflow-hidden relative">
+                    <img src="image_3.jpeg" alt="Shelving Unit Close-up Assembly" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <span class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full" data-en="Alignment Phase" data-hi="संरेखण चरण">Alignment Phase</span>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-stone-900 mb-1" data-en="Seamless Corner Joint Assembly" data-hi="निर्बाध कोने संयुक्त असेंबली">Seamless Corner Joint Assembly</h4>
+                    <p class="text-xs text-stone-500" data-en="Perfect vertical leveling engineered for modular office display cubes or walk-in closets." data-hi="मॉड्यूलर कार्यालय प्रदर्शन क्यूब या ड्रेसिंग कक्षों के लिए इंजीनियर किए गए पूर्ण लंबवत स्तर।">Perfect vertical leveling engineered for modular office display cubes or walk-in closets.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-stone-900 text-stone-300 p-8 rounded-xl flex flex-col sm:flex-row justify-between items-center gap-6">
+            <p class="text-sm max-w-xl text-center sm:text-left" data-en="\"From retail stores to home offices, we create perfectly fitted custom storage. Tell us your dimension parameters, and we will bring standard architecture layouts into execution.\"" data-hi="\"खुदरा स्टोरों से लेकर होम ऑफिस तक, हम पूरी तरह से कस्टम भंडारण बनाते हैं। हमें अपने आयाम पैरामीटर बताएं, और हम मानक आर्किटेक्चर लेआउट को निष्पादन में लाएंगे।\"">
+                "From retail stores to home offices, we create perfectly fitted custom storage. Tell us your dimension parameters, and we will bring standard architecture layouts into execution."
+            </p>
+            <a href="#contact" data-en="Get Custom Measurements" data-hi="कस्टम माप प्राप्त करें" class="whitespace-nowrap px-5 py-2.5 bg-white text-stone-950 font-bold text-xs rounded-md uppercase tracking-wider hover:bg-stone-100 transition">Get Custom Measurements</a>
+        </div>
+    </section>
+
+    <section id="furniture" class="py-24 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sm font-bold uppercase tracking-widest text-wood-brand" data-en="Exquisite Execution Gallery" data-hi="सुरुचिपूर्ण निष्पादन गैलरी">Exquisite Execution Gallery</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-1 mb-4" data-en="Finished Furniture: Form Meets Function" data-hi="तैयार फर्नीचर: रूप कार्य से मिलता है">Finished Furniture: Form Meets Function</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-16">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 order-last lg:order-first">
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-600 font-mono" data-en="Premium Residential Collection" data-hi="प्रीमियम आवासीय संग्रह">Premium Residential Collection</span>
+                        <h3 class="text-2xl font-bold text-stone-900 mt-1 mb-4" data-en="Integrated Storage Luxury Beds" data-hi="एकीकृत भंडारण विलासवान बिस्तर">Integrated Storage Luxury Beds</h3>
+                        <p class="text-stone-600 leading-relaxed mb-6" data-en="Durable, high-end, contemporary furniture built to last. Beds, dining tables, and more. Our customized bed builds feature dense ply load points, clean mica surfacing overlays, and heavy gas-lift assist mechanism channels for seamless storage usage." data-hi="टिकाऊ, उच्च-अंत, समकालीन फर्नीचर स्थायी रूप से निर्मित। बिस्तर, डाइनिंग टेबल और बहुत कुछ। हमारे अनुकूलित बिस्तर निर्माण घने प्लाई लोड बिंदु, स्वच्छ अभ्रक सतह ओवरले और निर्बाध भंडारण उपयोग के लिए भारी गैस-लिफ्ट सहायता तंत्र चैनल की सुविधा देते हैं।">
+                            Durable, high-end, contemporary furniture built to last. Beds, dining tables, and more. Our customized bed builds feature dense ply load points, clean mica surfacing overlays, and heavy gas-lift assist mechanism channels for seamless storage usage.
+                        </p>
+                        <div class="border-l-4 border-amber-500 pl-4 py-1 italic text-sm text-stone-600" data-en="Custom dimensions optimized precisely according to bedroom room space layout profiles." data-hi="बेडरूम कमरे के स्थान लेआउट प्रोफाइल के अनुसार सटीक रूप से अनुकूलित कस्टम आयाम।">
+                            Custom dimensions optimized precisely according to bedroom room space layout profiles.
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 bg-white p-3 rounded-2xl shadow-md border border-stone-200/40">
+                        <div class="h-80 sm:h-96 rounded-xl overflow-hidden bg-stone-200">
+                            <img src="image_1.jpeg" alt="Finished Luxury Storage Bed Structure" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 bg-white p-3 rounded-2xl shadow-md border border-stone-200/40">
+                        <div class="h-80 sm:h-[480px] rounded-xl overflow-hidden bg-stone-200">
+                            <img src="image_0.jpeg" alt="Finished Floor-to-Ceiling Wardrobe Showcase" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-600 font-mono" data-en="Premium Lamination Designs" data-hi="प्रीमियम लामिनेशन डिजाइन">Premium Lamination Designs</span>
+                        <h3 class="text-2xl font-bold text-stone-900 mt-1 mb-4" data-en="Floor-To-Ceiling Structural Wardrobes" data-hi="फर्श से छत तक संरचनात्मक अलमारी">Floor-To-Ceiling Structural Wardrobes</h3>
+                        <p class="text-stone-600 leading-relaxed mb-6" data-en="Custom floor-to-ceiling wardrobes that maximize your space and match your style. We employ seamless zero-bubble laminate pressing technology with premium marble finishes or high gloss designs to elevate modern aesthetics." data-hi="कस्टम फर्श-से-छत अलमारी जो आपके स्थान को अधिकतम करती है और आपकी शैली से मेल खाती है। हम आधुनिक सौंदर्यशास्त्र को उन्नत करने के लिए प्रीमियम संगमरमर फिनिश या उच्च चमक डिजाइन के साथ निर्बाध शून्य-बुलबुले लैमिनेट प्रेसिंग तकनीक का उपयोग करते हैं।">
+                            Custom floor-to-ceiling wardrobes that maximize your space and match your style. We employ seamless zero-bubble laminate pressing technology with premium marble finishes or high gloss designs to elevate modern aesthetics.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-3 bg-white rounded-lg border border-stone-200/60">
+                                <h5 class="font-bold text-sm text-stone-900" data-en="Anti-Warp Frame" data-hi="एंटी-वार्प फ्रेम">Anti-Warp Frame</h5>
+                                <p class="text-xs text-stone-500" data-en="Thick inner framing channels prevent door bending over time." data-hi="मोटे आंतरिक फ्रेमिंग चैनल समय के साथ दरवाजे के झुकने को रोकते हैं।">Thick inner framing channels prevent door bending over time.</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg border border-stone-200/60">
+                                <h5 class="font-bold text-sm text-stone-900" data-en="Custom Organizers" data-hi="कस्टम आयोजक">Custom Organizers</h5>
+                                <p class="text-xs text-stone-500" data-en="Built-in hidden lockers, tie racks, and soft jewelry trays." data-hi="निर्मित छिपे हुए लॉकर, टाई रैक और नरम गहने की ट्रे।">Built-in hidden lockers, tie racks, and soft jewelry trays.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us" class="py-24 bg-stone-950 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none flex items-center justify-center">
+            <i class="fa-solid fa-tree text-[500px]"></i>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sm font-bold uppercase tracking-widest text-amber-400" data-en="Our Core Pillars" data-hi="हमारे मुख्य स्तंभ">Our Core Pillars</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-1" data-en="Built On Absolute Professional Integrity" data-hi="पूर्ण व्यावसायिक अखंडता पर निर्मित">Built On Absolute Professional Integrity</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="text-center p-6 bg-stone-900/50 rounded-xl border border-stone-800 hover:border-amber-500/30 transition">
+                    <div class="w-16 h-16 bg-amber-400/10 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-6 border border-amber-400/20">
+                        <i class="fa-solid fa-user-tie text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3" data-en="Trained Craftsmen" data-hi="प्रशिक्षित कारीगर">Trained Craftsmen</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed" data-en="Led by master carpenters with decades of seasoned experience. Precision cutting, accurate drilling, and flawless finishing execution are basic standards in our workspace." data-hi="दशकों के अनुभव वाले मास्टर कारपेंटर के नेतृत्व में। सटीक कटिंग, सटीक ड्रिलिंग और त्रुटिहीन खत्म निष्पादन हमारे कार्यक्षेत्र में मूल मानदंड हैं।">
+                        Led by master carpenters with decades of seasoned experience. Precision cutting, accurate drilling, and flawless finishing execution are basic standards in our workspace.
+                    </p>
+                </div>
+
+                <div class="text-center p-6 bg-stone-900/50 rounded-xl border border-stone-800 hover:border-amber-500/30 transition">
+                    <div class="w-16 h-16 bg-amber-400/10 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-6 border border-amber-400/20">
+                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3" data-en="Termite-Proof Materials" data-hi="दीमक-प्रूफ सामग्री">Termite-Proof Materials</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed" data-en="We only suggest high-density, borer-proof, and anti-termite certified plywood matrices. Your structural assets will easily withstand generations without hollow degradation." data-hi="हम केवल उच्च-घनत्व, बोरर-प्रूफ और दीमक-प्रतिरोधी प्रमाणित प्लाई मेट्रिक्स का सुझाव देते हैं। आपकी संरचनात्मक संपत्तियां बिना किसी खोखली गिरावट के पीढ़ियों तक आसानी से टिकेंगी।">
+                        We only suggest high-density, borer-proof, and anti-termite certified plywood matrices. Your structural assets will easily withstand generations without hollow degradation.
+                    </p>
+                </div>
+
+                <div class="text-center p-6 bg-stone-900/50 rounded-xl border border-stone-800 hover:border-amber-500/30 transition">
+                    <div class="w-16 h-16 bg-amber-400/10 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-6 border border-amber-400/20">
+                        <i class="fa-solid fa-calendar-check text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3" data-en="On-Time Project Delivery" data-hi="समय पर परियोजना वितरण">On-Time Project Delivery</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed" data-en="We respect residential moving schedules. Materials are cataloged systematically, structures are pre-built at workshops, reducing dirty on-site execution days significantly." data-hi="हम आवासीय स्थानांतरण अनुसूची का सम्मान करते हैं। सामग्री को व्यवस्थित रूप से सूचीबद्ध किया जाता है, संरचनाएं कार्यशालाओं में पूर्व-निर्मित होती हैं, गंदे ऑन-साइट निष्पादन दिनों को काफी हद तक कम करते हैं।">
+                        We respect residential moving schedules. Materials are cataloged systematically, structures are pre-built at workshops, reducing dirty on-site execution days significantly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl shadow-xl border border-stone-200/60 overflow-hidden grid grid-cols-1">
+            <div class="p-8 sm:p-12">
+                <div class="text-center mb-10">
+                    <span class="text-sm font-bold uppercase tracking-widest text-wood-brand" data-en="Get in Touch" data-hi="संपर्क में आएं">Get in Touch</span>
+                    <h2 class="text-3xl font-extrabold text-stone-900 mt-1" data-en="Let's Build Something Beautiful" data-hi="कुछ सुंदर बनाते हैं">Let's Build Something Beautiful</h2>
+                    <p class="text-sm text-stone-500 mt-2" data-en="Fill the fast form query parameters below or reach out instantly via WhatsApp link indicators." data-hi="नीचे तेज़ फॉर्म क्वेरी पैरामीटर भरें या व्हाट्सएप लिंक संकेतकों के माध्यम से तुरंत संपर्क करें।">Fill the fast form query parameters below or reach out instantly via WhatsApp link indicators.</p>
+                </div>
+
+                <form action="#" method="POST" class="space-y-6" onsubmit="event.preventDefault(); alert('Thank you! Your inquiry has been logged.');">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-xs font-bold uppercase text-stone-700 mb-2" data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+                            <input type="text" id="name" required class="w-full bg-stone-50 border border-stone-200 rounded-md px-4 py-3 text-sm focus:outline-none focus:border-amber-500 transition">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-xs font-bold uppercase text-stone-700 mb-2" data-en="Phone Number" data-hi="फोन नंबर">Phone Number</label>
+                            <input type="tel" id="phone" required class="w-full bg-stone-50 border border-stone-200 rounded-md px-4 py-3 text-sm focus:outline-none focus:border-amber-500 transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="project-idea" class="block text-xs font-bold uppercase text-stone-700 mb-2" data-en="Project Requirements / Materials Needed" data-hi="परियोजना आवश्यकताएं / आवश्यक सामग्री">Project Requirements / Materials Needed</label>
+                        <textarea id="project-idea" rows="4" required placeholder="Describe what furniture or plywood elements you need..." class="w-full bg-stone-50 border border-stone-200 rounded-md px-4 py-3 text-sm focus:outline-none focus:border-amber-500 transition" data-en-placeholder="Describe what furniture or plywood elements you need..." data-hi-placeholder="बताएं कि आपको किस फर्नीचर या प्लाई तत्वों की आवश्यकता है..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-stone-900 text-white font-bold text-sm rounded-md shadow-md hover:bg-stone-800 transition uppercase tracking-wider" data-en="Submit Online Enquiry" data-hi="ऑनलाइन पूछताछ जमा करें">
+                        Submit Online Enquiry
+                    </button>
+                </form>
+
+                <div class="relative my-8 flex items-center justify-center">
+                    <div class="absolute inset-0 w-full border-t border-stone-200"></div>
+                    <span class="relative bg-white px-4 text-xs font-bold text-stone-400 uppercase tracking-widest" data-en="OR CONNECT LIVE" data-hi="या सीधे कनेक्ट करें">OR CONNECT LIVE</span>
+                </div>
+
+                <div class="text-center">
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Vishwakarma%20Carpenters,%20I%20visited%20your%20website%20and%20want%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" data-en="Chat Instantly on WhatsApp" data-hi="व्हाट्सएप पर तुरंत चैट करें" class="inline-flex items-center gap-3 px-8 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-full shadow-lg transition transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Chat Instantly on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-950 text-stone-400 py-12 border-t border-stone-900 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-4 text-xs" data-en="saghunaha babatpur airport road (221006)" data-hi="सघुनहा बबतपुर हवाई अड्डा सड़क (221006)">saghunaha babatpur airport road (221006)</h4>
+                <p class="leading-relaxed text-stone-400">
+                    <i class="fa-solid fa-location-dot text-amber-500 mr-2"></i> <span data-en="Vishwakarma Carpenter & Plywood Store," data-hi="विश्वकर्मा कारपेंटर और प्लाई स्टोर,">Vishwakarma Carpenter & Plywood Store,</span><br>
+                    <span data-en="Main Market Commercial Zone," data-hi="मुख्य बाजार वाणिज्यिक क्षेत्र,">Main Market Commercial Zone,</span><br>
+                    <span data-en="Varanasi, Uttar Pradesh - 221006" data-hi="वाराणसी, उत्तर प्रदेश - 221006">Varanasi, Uttar Pradesh - 221006</span>
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-4 text-xs" data-en="Business Working Hours" data-hi="व्यावसायिक कार्य के घंटे">Business Working Hours</h4>
+                <ul class="space-y-2 text-stone-400">
+                    <li><span class="font-medium text-stone-300" data-en="Monday - Saturday:" data-hi="सोमवार - शनिवार:">Monday - Saturday:</span> <span data-en="09:30 AM - 08:30 PM" data-hi="09:30 पूर्वाह्न - 08:30 अपराह्न">09:30 AM - 08:30 PM</span></li>
+                    <li><span class="font-medium text-stone-300" data-en="Sunday:" data-hi="रविवार:">Sunday:</span> <span data-en="[Closed / On-Call Only]" data-hi="[बंद / केवल कॉल पर]">[Closed / On-Call Only]</span></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-4 text-xs" data-en="Direct Phone Lines" data-hi="सीधी फोन लाइनें">Direct Phone Lines</h4>
+                <p class="text-stone-400 mb-2">
+                    <i class="fa-solid fa-phone text-amber-500 mr-2"></i> <span data-en="Primary:" data-hi="प्राथमिक:">Primary:</span> <a href=tel:+919996121705 class="hover:text-white transition">+91 99961 21705</a>
+                </p>
+                <p class="text-stone-400">
+                    <i class="fa-solid fa-envelope text-amber-500 mr-2"></i> <span data-en="Email:" data-hi="ईमेल:">Email:</span> premvish249@gmail.com
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-stone-900 text-center text-xs text-stone-600" data-en="&copy; 2026 Vishwakarma Carpenter & Plywood. All Rights Reserved. Crafted with Premium Modern Standards." data-hi="&copy; 2026 विश्वकर्मा कारपेंटर और प्लाई। सर्वाधिकार सुरक्षित। प्रीमियम आधुनिक मानकों के साथ तैयार।">
+            &copy; 2026 Vishwakarma Carpenter & Plywood. All Rights Reserved. Crafted with Premium Modern Standards.
+        </div>
+    </footer>
+
+    <script>
+        // Language Toggle Functionality
+        let currentLanguage = 'en';
+
+        const langToggleBtn = document.getElementById('lang-toggle');
+        const langToggleMobileBtn = document.getElementById('lang-toggle-mobile');
+
+        function setLanguage(lang) {
+            currentLanguage = lang;
+            document.documentElement.lang = lang;
+
+            // Update all elements with data attributes
+            document.querySelectorAll('[data-en][data-hi]').forEach(element => {
+                const text = element.getAttribute(`data-${lang}`);
+                if (text) {
+                    element.textContent = text;
+                }
+            });
+
+            // Update form placeholders
+            const projectTextarea = document.getElementById('project-idea');
+            if (projectTextarea) {
+                const placeholderAttr = `data-${lang}-placeholder`;
+                const placeholder = projectTextarea.getAttribute(placeholderAttr);
+                if (placeholder) {
+                    projectTextarea.placeholder = placeholder;
+                }
+            }
+
+            // Save preference to localStorage
+            localStorage.setItem('preferredLanguage', lang);
+
+            // Update button states
+            updateToggleButtons();
+        }
+
+        function updateToggleButtons() {
+            if (langToggleBtn) {
+                const enSpan = langToggleBtn.querySelector('[data-en="EN"]');
+                const hiSpan = langToggleBtn.querySelector('[data-en="हिंदी"]');
+                if (enSpan && hiSpan) {
+                    if (currentLanguage === 'en') {
+                        enSpan.style.fontWeight = 'bold';
+                        enSpan.style.color = '#fbbf24';
+                        hiSpan.style.fontWeight = 'normal';
+                        hiSpan.style.color = 'inherit';
+                    } else {
+                        enSpan.style.fontWeight = 'normal';
+                        enSpan.style.color = 'inherit';
+                        hiSpan.style.fontWeight = 'bold';
+                        hiSpan.style.color = '#fbbf24';
+                    }
+                }
+            }
+        }
+
+        // Event listeners for language toggle
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', () => {
+                const newLang = currentLanguage === 'en' ? 'hi' : 'en';
+                setLanguage(newLang);
+            });
+        }
+
+        if (langToggleMobileBtn) {
+            langToggleMobileBtn.addEventListener('click', () => {
+                const newLang = currentLanguage === 'en' ? 'hi' : 'en';
+                setLanguage(newLang);
+            });
+        }
+
+        // Initialize language from localStorage or default to English
+        const savedLanguage = localStorage.getItem('preferredLanguage') || 'en';
+        setLanguage(savedLanguage);
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        });
+
+        // Material popup modal functionality
+        const materialCards = document.querySelectorAll('.material-card');
+        const materialModal = document.getElementById('material-modal');
+        const materialModalImage = document.getElementById('material-modal-image');
+        const materialModalTitle = document.getElementById('material-modal-title');
+        const materialModalClose = document.getElementById('material-modal-close');
+        let activeMaterialTitleEn = '';
+        let activeMaterialTitleHi = '';
+
+        function openMaterialModal(imageUrl, titleEn, titleHi) {
+            activeMaterialTitleEn = titleEn;
+            activeMaterialTitleHi = titleHi;
+            materialModalImage.src = imageUrl;
+            materialModalImage.alt = currentLanguage === 'en' ? titleEn : titleHi;
+            updateModalTitle();
+            materialModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMaterialModal() {
+            materialModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function updateModalTitle() {
+            if (!materialModal) return;
+            materialModalTitle.textContent = currentLanguage === 'en' ? activeMaterialTitleEn : activeMaterialTitleHi;
+            materialModalImage.alt = currentLanguage === 'en' ? activeMaterialTitleEn : activeMaterialTitleHi;
+        }
+
+        materialCards.forEach(card => {
+            const imageUrl = card.dataset.image;
+            const titleEn = card.dataset.titleEn;
+            const titleHi = card.dataset.titleHi;
+
+            card.addEventListener('click', () => {
+                openMaterialModal(imageUrl, titleEn, titleHi);
+            });
+
+            card.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    openMaterialModal(imageUrl, titleEn, titleHi);
+                }
+            });
+        });
+
+        if (materialModalClose) {
+            materialModalClose.addEventListener('click', closeMaterialModal);
+        }
+
+        if (materialModal) {
+            materialModal.addEventListener('click', event => {
+                if (event.target === materialModal) {
+                    closeMaterialModal();
+                }
+            });
+        }
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && materialModal && !materialModal.classList.contains('hidden')) {
+                closeMaterialModal();
+            }
+        });
+
+        // Close menu drawer instantly when navigating inside sub-anchors
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.querySelector('i').classList.add('fa-bars');
+                menuBtn.querySelector('i').classList.remove('fa-xmark');
+            });
+        });
+    </script>
+</body>
+</html>
